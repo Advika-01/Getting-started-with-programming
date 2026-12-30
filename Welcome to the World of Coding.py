@@ -1,0 +1,5 @@
+print("Welcome to the world of coding!")
+print(1)
+print("You can make anything from games to websites \n")
+print("Although you have to learn how to use it first", 5)
+print("Let's start now",end="!")
